@@ -1,0 +1,9 @@
+name: caller
+on:
+  workflow_dispatch:
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  call:
+    uses: zerohumansAI/rce-proof/.github/workflows/reusable.yml@main
